@@ -1,0 +1,26 @@
+name: weekly-labs
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Run every week's tests
+        run: |
+          fail=0
+          for d in week-*/; do
+            echo "::group::$d"
+            (cd "$d" && python -m pytest) || fail=1
+            echo "::endgroup::"
+          done
+          exit $fail
