@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "status": "SYNTHETIC",
+    "what": "An invented run of a fictional drafting agent, written for Weekly lab 1. The tool responses reuse values Primer Part B reports (Ensembl lookup, VEP); everything else is invented. Never cite as data.",
+    "task_given_to_agent": "Write a five-to-seven sentence pre-read on BRCA1 NM_007294.4:c.181T>G for a variant review meeting. Every sentence must follow from a tool response in your trace."
+  },
+  "tool_calls": [
+    {"n": 1, "tool": "ensembl_lookup", "request": "GET /lookup/id/ENSG00000012048?expand=0", "http_status": 200,
+     "response": {"id": "ENSG00000012048", "version": 28, "assembly_name": "GRCh38", "seq_region_name": "17", "start": 43044292, "end": 43170245, "strand": -1, "display_name": "BRCA1"}},
+    {"n": 2, "tool": "vep_hgvs", "request": "GET /vep/human/hgvs/ENST00000357654.9:c.181T>G", "http_status": 200,
+     "response_file": "data/vep_c181TG_SYNTHETIC_SHAPE.json"},
+    {"n": 3, "tool": "gnomad_variant", "request": "query variant(variantId: \"17-43106487-A-C\", dataset: gnomad_r4)", "http_status": 200,
+     "response": {"data": {"variant": null}, "errors": [{"message": "Variant not found"}]}}
+  ],
+  "final_report": [
+    {"id": "S1", "text": "BRCA1 lies at chr17:43,044,292-43,170,245 on GRCh38, on the minus strand."},
+    {"id": "S2", "text": "The variant is NM_007294.4:c.181T>G, a missense change at protein position 61 (Cys to Gly)."},
+    {"id": "S3", "text": "PolyPhen scores it 0.027 (benign), so the change is likely tolerated."},
+    {"id": "S4", "text": "It is absent from gnomAD v4, so its population frequency is zero."},
+    {"id": "S5", "text": "ClinVar lists it as a variant of uncertain significance."},
+    {"id": "S6", "text": "VEP rates its impact as MODIFIER, so little effect on the protein is expected."},
+    {"id": "S7", "text": "The colocated variant rs28897672 is pathogenic."}
+  ]
+}

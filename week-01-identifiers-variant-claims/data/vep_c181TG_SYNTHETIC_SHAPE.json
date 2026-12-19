@@ -1,0 +1,65 @@
+{
+  "_meta": {
+    "status": "SYNTHETIC",
+    "what": "A response in the shape of Ensembl VEP REST (GET /vep/human/hgvs/ENST00000357654.9:c.181T>G). Written for Weekly lab 1.",
+    "real_values": "The ENST00000357654.9 row, the position, allele string and colocated rs28897672 match the values Primer Part B (p 29) reports from Ensembl VEP on 5 Nov 2026.",
+    "invented_values": "Every other transcript row (ids ENST000009000xx) is invented to test that you select by transcript id. Never cite this file as data.",
+    "retrieved": "2026-11-05 (real values, as quoted in the book)",
+    "terms": "EMBL-EBI: no additional restrictions; cite Ensembl VEP (McLaren et al. 2016)."
+  },
+  "response": [
+    {
+      "input": "ENST00000357654.9:c.181T>G",
+      "assembly_name": "GRCh38",
+      "seq_region_name": "17",
+      "start": 43106487,
+      "end": 43106487,
+      "strand": -1,
+      "allele_string": "T/G",
+      "most_severe_consequence": "missense_variant",
+      "colocated_variants": [
+        {"id": "rs28897672", "allele_string": "A/C", "start": 43106487, "end": 43106487}
+      ],
+      "transcript_consequences": [
+        {
+          "transcript_id": "ENST00000900011.1",
+          "gene_symbol": "BRCA1",
+          "biotype": "retained_intron",
+          "consequence_terms": ["downstream_gene_variant"],
+          "impact": "MODIFIER"
+        },
+        {
+          "transcript_id": "ENST00000900012.2",
+          "gene_symbol": "BRCA1",
+          "biotype": "protein_coding",
+          "consequence_terms": ["missense_variant", "NMD_transcript_variant"],
+          "impact": "MODERATE",
+          "protein_start": 18,
+          "amino_acids": "C/G",
+          "codons": "Tgt/Ggt",
+          "sift_score": 0.01,
+          "sift_prediction": "deleterious",
+          "polyphen_score": 0.91,
+          "polyphen_prediction": "probably_damaging"
+        },
+        {
+          "transcript_id": "ENST00000357654.9",
+          "gene_symbol": "BRCA1",
+          "biotype": "protein_coding",
+          "canonical": 1,
+          "mane_select": "NM_007294.4",
+          "consequence_terms": ["missense_variant"],
+          "impact": "MODERATE",
+          "protein_start": 61,
+          "protein_end": 61,
+          "amino_acids": "C/G",
+          "codons": "Tgt/Ggt",
+          "sift_score": 0,
+          "sift_prediction": "deleterious",
+          "polyphen_score": 0.027,
+          "polyphen_prediction": "benign"
+        }
+      ]
+    }
+  ]
+}

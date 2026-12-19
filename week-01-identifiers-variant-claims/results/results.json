@@ -1,0 +1,294 @@
+{
+  "lab": "week-01-identifiers-variant-claims",
+  "run_date": "2026-12-19",
+  "identifiers": {
+    "n": 26,
+    "flagged": 7,
+    "by_warning": {
+      "PREDICTED_MODEL": 1,
+      "UNVERSIONED": 3,
+      "AMBIGUOUS_INTEGER": 1,
+      "ENTRY_NAME_NOT_ACCESSION": 1,
+      "SYMBOL_OR_UNKNOWN": 1
+    },
+    "per_identifier": [
+      {
+        "id": "NM_007294.4",
+        "kind": "refseq_mrna",
+        "database": "RefSeq",
+        "curated": true,
+        "versioned": true,
+        "warnings": []
+      },
+      {
+        "id": "NC_000017.11",
+        "kind": "refseq_chromosome",
+        "database": "RefSeq",
+        "curated": true,
+        "versioned": true,
+        "warnings": []
+      },
+      {
+        "id": "NP_000537.3",
+        "kind": "refseq_protein",
+        "database": "RefSeq",
+        "curated": true,
+        "versioned": true,
+        "warnings": []
+      },
+      {
+        "id": "XM_011524789.2",
+        "kind": "refseq_predicted",
+        "database": "RefSeq",
+        "curated": false,
+        "versioned": true,
+        "warnings": [
+          "PREDICTED_MODEL"
+        ]
+      },
+      {
+        "id": "NR_000000.1",
+        "kind": "refseq_ncrna",
+        "database": "RefSeq",
+        "curated": true,
+        "versioned": true,
+        "warnings": []
+      },
+      {
+        "id": "ENSG00000012048.28",
+        "kind": "ensembl_gene",
+        "database": "Ensembl",
+        "curated": true,
+        "versioned": true,
+        "warnings": []
+      },
+      {
+        "id": "ENST00000269305",
+        "kind": "ensembl_transcript",
+        "database": "Ensembl",
+        "curated": true,
+        "versioned": false,
+        "warnings": [
+          "UNVERSIONED"
+        ]
+      },
+      {
+        "id": "ENST00000357654.9",
+        "kind": "ensembl_transcript",
+        "database": "Ensembl",
+        "curated": true,
+        "versioned": true,
+        "warnings": []
+      },
+      {
+        "id": "ENSP00000350283.3",
+        "kind": "ensembl_protein",
+        "database": "Ensembl",
+        "curated": true,
+        "versioned": true,
+        "warnings": []
+      },
+      {
+        "id": "HGNC:1100",
+        "kind": "hgnc",
+        "database": "HGNC",
+        "curated": true,
+        "versioned": null,
+        "warnings": []
+      },
+      {
+        "id": "672",
+        "kind": "ambiguous_integer",
+        "database": "unknown",
+        "curated": null,
+        "versioned": null,
+        "warnings": [
+          "AMBIGUOUS_INTEGER"
+        ]
+      },
+      {
+        "id": "rs1042522",
+        "kind": "dbsnp",
+        "database": "dbSNP",
+        "curated": false,
+        "versioned": null,
+        "warnings": []
+      },
+      {
+        "id": "rs80357914",
+        "kind": "dbsnp",
+        "database": "dbSNP",
+        "curated": false,
+        "versioned": null,
+        "warnings": []
+      },
+      {
+        "id": "VCV000017661.165",
+        "kind": "clinvar_variation",
+        "database": "ClinVar",
+        "curated": null,
+        "versioned": true,
+        "warnings": []
+      },
+      {
+        "id": "VCV000017661",
+        "kind": "clinvar_variation",
+        "database": "ClinVar",
+        "curated": null,
+        "versioned": false,
+        "warnings": [
+          "UNVERSIONED"
+        ]
+      },
+      {
+        "id": "P38398",
+        "kind": "uniprot",
+        "database": "UniProtKB",
+        "curated": null,
+        "versioned": null,
+        "warnings": []
+      },
+      {
+        "id": "Q9Y6K9",
+        "kind": "uniprot",
+        "database": "UniProtKB",
+        "curated": null,
+        "versioned": null,
+        "warnings": []
+      },
+      {
+        "id": "BRCA1_HUMAN",
+        "kind": "uniprot_entry_name",
+        "database": "UniProtKB",
+        "curated": null,
+        "versioned": null,
+        "warnings": [
+          "ENTRY_NAME_NOT_ACCESSION"
+        ]
+      },
+      {
+        "id": "1JM7",
+        "kind": "pdb_structure",
+        "database": "PDB",
+        "curated": null,
+        "versioned": null,
+        "warnings": []
+      },
+      {
+        "id": "AF-P38398-F1",
+        "kind": "alphafold_model",
+        "database": "AlphaFold DB",
+        "curated": null,
+        "versioned": null,
+        "warnings": []
+      },
+      {
+        "id": "HP:0003002",
+        "kind": "hpo_term",
+        "database": "HPO",
+        "curated": true,
+        "versioned": null,
+        "warnings": []
+      },
+      {
+        "id": "GO:0006281",
+        "kind": "go_term",
+        "database": "Gene Ontology",
+        "curated": true,
+        "versioned": null,
+        "warnings": []
+      },
+      {
+        "id": "GSE12345",
+        "kind": "geo_series",
+        "database": "GEO",
+        "curated": false,
+        "versioned": null,
+        "warnings": []
+      },
+      {
+        "id": "SRR2584866",
+        "kind": "sra_run",
+        "database": "SRA/ENA/DDBJ",
+        "curated": false,
+        "versioned": null,
+        "warnings": []
+      },
+      {
+        "id": "CCDS11453",
+        "kind": "ccds",
+        "database": "CCDS",
+        "curated": true,
+        "versioned": false,
+        "warnings": [
+          "UNVERSIONED"
+        ]
+      },
+      {
+        "id": "BRCA1",
+        "kind": "symbol_or_unknown",
+        "database": "unknown",
+        "curated": null,
+        "versioned": null,
+        "warnings": [
+          "SYMBOL_OR_UNKNOWN"
+        ]
+      }
+    ]
+  },
+  "coordinates": {
+    "brca1_browser": "chr17:43,044,292-43,170,245",
+    "brca1_length_bp": 125954,
+    "c181_on_transcript_strand": "T>G"
+  },
+  "vep": {
+    "cassette_status": "SYNTHETIC",
+    "mane_transcript": "ENST00000357654.9",
+    "mane_consequence": [
+      "missense_variant"
+    ],
+    "mane_protein_start": 61,
+    "first_row_transcript": "ENST00000900011.1",
+    "first_row_consequence": [
+      "downstream_gene_variant"
+    ],
+    "predictors_disagree_on_mane": true
+  },
+  "claims": {
+    "n_claims": 8,
+    "well_formed": 2,
+    "well_formed_rate": 0.25,
+    "broken_by_rule": {
+      "R1": 2,
+      "R2": 1,
+      "R3": 1,
+      "R4": 2,
+      "R5": 1,
+      "R6": 1
+    },
+    "per_claim": {
+      "K1": [
+        "R1",
+        "R4"
+      ],
+      "K2": [],
+      "K3": [
+        "R1",
+        "R2"
+      ],
+      "K4": [
+        "R3"
+      ],
+      "K5": [
+        "R5"
+      ],
+      "K6": [
+        "R4"
+      ],
+      "K7": [
+        "R6"
+      ],
+      "K8": []
+    }
+  }
+}

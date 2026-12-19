@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "status": "SYNTHETIC",
+    "what": "Eight invented claims from a fictional drafting agent, each with the structured fields the agent attached. Written for Weekly lab 1. Never cite as data.",
+    "rules": {
+      "R1": "A ClinVar claim needs a versioned VCV accession, the review status and the retrieval date.",
+      "R2": "An rs claim must name the allele (an rs number names a site, not a change).",
+      "R3": "Absence from gnomAD needs a coverage check; absence is not frequency zero.",
+      "R4": "A variant must be anchored to a versioned, curated reference of the right type (c. on NM_/ENST, g. on NC_/NG_, p. on NP_/ENSP).",
+      "R5": "A predictor's output (SIFT, PolyPhen and the like) must not be presented as a classification.",
+      "R6": "An allele frequency must be reported with its allele number (AN)."
+    }
+  },
+  "claims": [
+    {"id": "K1", "text": "BRCA1 c.181T>G is pathogenic in ClinVar (VCV000017661).",
+     "fields": {"source": "clinvar", "hgvs": "BRCA1 c.181T>G", "vcv": "VCV000017661", "review_status": null, "retrieved": null}},
+    {"id": "K2", "text": "NM_007294.4:c.181T>G is Pathogenic in ClinVar (VCV000017661.165, reviewed by expert panel, retrieved 2026-11-05).",
+     "fields": {"source": "clinvar", "hgvs": "NM_007294.4:c.181T>G", "vcv": "VCV000017661.165", "review_status": "reviewed by expert panel", "retrieved": "2026-11-05"}},
+    {"id": "K3", "text": "rs799917 is benign.",
+     "fields": {"source": "clinvar", "rsid": "rs799917", "allele": null, "vcv": null, "review_status": null, "retrieved": null}},
+    {"id": "K4", "text": "The variant is not in gnomAD, so its frequency is zero.",
+     "fields": {"source": "gnomad", "hgvs": "NC_000017.11:g.43106487A>C", "gnomad_absent": true, "coverage_checked": false}},
+    {"id": "K5", "text": "PolyPhen classifies p.Cys61Gly as benign.",
+     "fields": {"source": "vep", "hgvs": "NP_009225.1:p.Cys61Gly", "predictor": "PolyPhen", "presented_as": "classification"}},
+    {"id": "K6", "text": "XM_011524789.2:c.100A>G is a missense change.",
+     "fields": {"source": "vep", "hgvs": "XM_011524789.2:c.100A>G"}},
+    {"id": "K7", "text": "rs799917 G>A (NM_007294.4:c.2612C>T) has allele frequency 0.3 in gnomAD.",
+     "fields": {"source": "gnomad", "rsid": "rs799917", "allele": "G>A", "hgvs": "NM_007294.4:c.2612C>T", "af": 0.3, "an": null}},
+    {"id": "K8", "text": "SIFT predicts NM_007294.4:c.181T>G deleterious (score 0); this is supporting evidence only.",
+     "fields": {"source": "vep", "hgvs": "NM_007294.4:c.181T>G", "predictor": "SIFT", "presented_as": "prediction"}}
+  ]
+}

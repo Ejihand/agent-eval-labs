@@ -1,0 +1,27 @@
+identifier,where_it_came_from
+NM_007294.4,Primer Part B Table 6.2 (BRCA1 MANE Select mRNA)
+NC_000017.11,Primer Part B Table 6.2 (chr17 on GRCh38)
+NP_000537.3,Exercise 6.2
+XM_011524789.2,Exercise 6.2 (predicted model)
+NR_000000.1,shape example only (not a real record)
+ENSG00000012048.28,Primer Part B Table 6.3 (BRCA1 gene on GRCh38)
+ENST00000269305,Exercise 6.2 (unversioned transcript)
+ENST00000357654.9,Primer Part B Table 6.3 (BRCA1 MANE transcript)
+ENSP00000350283.3,Primer Part B Table 6.3 (BRCA1 protein)
+HGNC:1100,Primer Part B Table 6.2
+672,Primer Part B Table 6.2 (NCBI Gene ID written as a bare integer)
+rs1042522,Exercise 6.2
+rs80357914,Primer Part B Table 6.2
+VCV000017661.165,Primer Part B Table 6.2 (versioned ClinVar variation)
+VCV000017661,agent output (unversioned ClinVar variation)
+P38398,Primer Part B Table 6.2 (UniProt accession)
+Q9Y6K9,Exercise 6.2
+BRCA1_HUMAN,agent tool call (UniProt entry name)
+1JM7,Primer Part B Table 6.2 (PDB structure)
+AF-P38398-F1,Primer Part B Table 6.2 (AlphaFold model)
+HP:0003002,Primer Part B Table 6.2
+GO:0006281,Primer Part B Table 6.2
+GSE12345,Exercise 6.2
+SRR2584866,Primer Part B Table 6.2
+CCDS11453,Primer Part B Table 6.2
+BRCA1,agent tool call (a gene symbol)
